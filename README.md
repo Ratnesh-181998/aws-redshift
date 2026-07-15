@@ -1,4 +1,4 @@
-# aws-redshift
+# AWS Redshift
 Amazon Redshift is a fully managed, petabyte-scale cloud data warehouse service. It uses massively parallel processing (MPP) and columnar storage to run complex SQL analytics on massive datasets. You can deploy it as a Provisioned Cluster (for predictable workloads) or as Redshift Serverless (which scales automatically)
 
 - http://aws.amazon.com/redshift/
@@ -7,6 +7,15 @@ Amazon Redshift is a fully managed, petabyte-scale cloud data warehouse service.
 - https://docs.aws.amazon.com/redshift/
 - https://docs.aws.amazon.com/redshift/latest/gsg/getting-started.html
 
+---
+
+- https://github.com/awslabs/amazon-redshift-utils
+- https://github.com/aws-samples/getting-started-with-amazon-redshift-data-api
+- https://github.com/topics/redshift
+- https://github.com/aws/amazon-redshift-python-driver
+- https://github.com/aws-samples/amazon-redshift-infrastructure-automation
+- https://github.com/sharpbracket/redshift
+- https://github.com/aws/awesome-redshift
   
 ---
 
